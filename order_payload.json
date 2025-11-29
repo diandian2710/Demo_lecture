@@ -1,0 +1,13 @@
+{
+  "customerName": "John Doe",
+  "orderDate": "2025-11-29T10:00:00Z",
+  "totalAmount": 123.45,
+  "status": "PENDING",
+  "shippingAddress": {
+    "street": "123 Main St",
+    "city": "Anytown",
+    "state": "CA",
+    "zipCode": "90210",
+    "country": "USA"
+  }
+}
